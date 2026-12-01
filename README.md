@@ -274,6 +274,7 @@ TO SOLVE CODING QUESTIONS AND CONNECT WITH GITHUB
 | [0225-implement-stack-using-queues](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0232-implement-queue-using-stacks) |
 | [0303-range-sum-query-immutable](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0303-range-sum-query-immutable) |
+| [0933-number-of-recent-calls](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0933-number-of-recent-calls) |
 ## Greedy
 |  |
 | ------- |
@@ -306,4 +307,9 @@ TO SOLVE CODING QUESTIONS AND CONNECT WITH GITHUB
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0232-implement-queue-using-stacks) |
+| [0933-number-of-recent-calls](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0933-number-of-recent-calls) |
+## Data Stream
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
