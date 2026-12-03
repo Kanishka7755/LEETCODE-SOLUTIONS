@@ -46,6 +46,7 @@ TO SOLVE CODING QUESTIONS AND CONNECT WITH GITHUB
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0136-single-number) |
+| [0190-reverse-bits](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0190-reverse-bits) |
 | [0231-power-of-two](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0342-power-of-four) |
@@ -264,6 +265,7 @@ TO SOLVE CODING QUESTIONS AND CONNECT WITH GITHUB
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0053-maximum-subarray) |
+| [0190-reverse-bits](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0190-reverse-bits) |
 ## Stack
 |  |
 | ------- |
