@@ -205,6 +205,7 @@ TO SOLVE CODING QUESTIONS AND CONNECT WITH GITHUB
 | [2200-find-all-k-distant-indices-in-an-array](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/2200-find-all-k-distant-indices-in-an-array) |
 | [2460-apply-operations-to-an-array](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/2460-apply-operations-to-an-array) |
 | [2697-lexicographically-smallest-palindrome](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/2697-lexicographically-smallest-palindrome) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/3884-first-matching-character-from-both-ends) |
 ## Newton's Method
 |  |
 | ------- |
@@ -232,6 +233,7 @@ TO SOLVE CODING QUESTIONS AND CONNECT WITH GITHUB
 | [2409-count-days-spent-together](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/2409-count-days-spent-together) |
 | [2697-lexicographically-smallest-palindrome](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/2697-lexicographically-smallest-palindrome) |
 | [3498-reverse-degree-of-a-string](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/3498-reverse-degree-of-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/3884-first-matching-character-from-both-ends) |
 ## Prefix Sum
 |  |
 | ------- |
