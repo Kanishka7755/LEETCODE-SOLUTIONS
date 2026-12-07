@@ -81,6 +81,7 @@ TO SOLVE CODING QUESTIONS AND CONNECT WITH GITHUB
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0643-maximum-average-subarray-i) |
+| [0682-baseball-game](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0682-baseball-game) |
 | [0821-shortest-distance-to-a-character](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0821-shortest-distance-to-a-character) |
 | [0905-sort-array-by-parity](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0922-sort-array-by-parity-ii) |
@@ -143,6 +144,7 @@ TO SOLVE CODING QUESTIONS AND CONNECT WITH GITHUB
 | ------- |
 | [0258-add-digits](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0412-fizz-buzz) |
+| [0682-baseball-game](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0844-backspace-string-compare) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1920-build-array-from-permutation](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/1920-build-array-from-permutation) |
@@ -277,6 +279,7 @@ TO SOLVE CODING QUESTIONS AND CONNECT WITH GITHUB
 | [0020-valid-parentheses](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0020-valid-parentheses) |
 | [0225-implement-stack-using-queues](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0232-implement-queue-using-stacks) |
+| [0682-baseball-game](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/1700-number-of-students-unable-to-eat-lunch) |
