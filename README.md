@@ -228,6 +228,7 @@ TO SOLVE CODING QUESTIONS AND CONNECT WITH GITHUB
 | [0680-valid-palindrome-ii](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0680-valid-palindrome-ii) |
 | [0821-shortest-distance-to-a-character](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0821-shortest-distance-to-a-character) |
 | [0844-backspace-string-compare](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0844-backspace-string-compare) |
+| [1021-remove-outermost-parentheses](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1108-defanging-an-ip-address](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/1108-defanging-an-ip-address) |
 | [1768-merge-strings-alternately](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/1768-merge-strings-alternately) |
@@ -281,6 +282,7 @@ TO SOLVE CODING QUESTIONS AND CONNECT WITH GITHUB
 | [0232-implement-queue-using-stacks](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0232-implement-queue-using-stacks) |
 | [0682-baseball-game](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0844-backspace-string-compare) |
+| [1021-remove-outermost-parentheses](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2000-reverse-prefix-of-word](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/2000-reverse-prefix-of-word) |
@@ -308,6 +310,7 @@ TO SOLVE CODING QUESTIONS AND CONNECT WITH GITHUB
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0020-valid-parentheses) |
+| [1021-remove-outermost-parentheses](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/1021-remove-outermost-parentheses) |
 ## Bubble Sort
 |  |
 | ------- |
