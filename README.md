@@ -7,6 +7,7 @@ TO SOLVE CODING QUESTIONS AND CONNECT WITH GITHUB
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0070-climbing-stairs) |
@@ -169,6 +170,7 @@ TO SOLVE CODING QUESTIONS AND CONNECT WITH GITHUB
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0013-roman-to-integer) |
 | [0141-linked-list-cycle](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0141-linked-list-cycle) |
 | [0217-contains-duplicate](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0219-contains-duplicate-ii) |
@@ -217,6 +219,7 @@ TO SOLVE CODING QUESTIONS AND CONNECT WITH GITHUB
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/Kanishka7755/LEETCODE-SOLUTIONS/tree/master/0125-valid-palindrome) |
